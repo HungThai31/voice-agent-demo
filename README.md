@@ -44,7 +44,6 @@ The first version was built on self-hosted speech and language models. That setu
 ## Notes
 
 - All names, phone numbers, addresses and orders in the video are invented.
-- Replies take about 3 to 7 seconds in this demo, because speech recognition, reasoning and voice run one after another. Streaming them in parallel is the next step for production use.
 - The source code is private. I'm happy to walk through it on a call.
 - Agent voice generated with [ElevenLabs](https://elevenlabs.io).
 
