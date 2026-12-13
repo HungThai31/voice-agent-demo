@@ -9,6 +9,10 @@ A caller phones in, the agent recognizes them, finds the right order, and logs a
 <!-- VIDEO: drag voice-agent-demo.mp4 onto the line below, in the GitHub web editor -->
 
 
+https://github.com/user-attachments/assets/ad4c5d50-6e4c-4a50-b08d-610d4cb78fe7
+
+
+
 [Download the video (6 MB)](https://github.com/HungThai31/voice-agent-demo/raw/main/voice-agent-demo.mp4)
 
 ## What happens in the call
