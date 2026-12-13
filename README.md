@@ -2,9 +2,14 @@
 
 A caller phones in, the agent recognizes them, finds the right order, and logs a fee increase request. Recorded in one take, 2 min 45 s.
 
-[![Watch the demo](thumbnail.jpg)](voice-agent-demo.mp4)
+[![Watch the demo](thumbnail.jpg)](#watch-the-demo)
 
-**[▶ Watch the demo (2:45, with sound)](voice-agent-demo.mp4)**
+## Watch the demo
+
+<!-- VIDEO: drag voice-agent-demo.mp4 onto the line below, in the GitHub web editor -->
+
+
+[Download the video (6 MB)](https://github.com/HungThai31/voice-agent-demo/raw/main/voice-agent-demo.mp4)
 
 ## What happens in the call
 
